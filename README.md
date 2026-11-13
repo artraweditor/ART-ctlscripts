@@ -51,4 +51,9 @@ Note that many of the scripts depend also on the `_artlib.ctl` auxiliary library
 
 - `tinteq.ctl`: add a color cast to each pixel according to its luminance
 
+- `videograding.ctl`: primary colour grading in log space (ACEScct) with
+  the classic lift/gamma/gain controls (each with a hue/saturation colour cast
+  and a luminance adjuster), plus global offset, contrast (with pivot) and
+  saturation
+
 - `wbchmix.ctl`: white balance and RGB primaries correction
