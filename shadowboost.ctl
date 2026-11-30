@@ -1,5 +1,8 @@
 // @ART-colorspace: "rec2020"
 // @ART-label: "$CTL_SHADOW_LIFTING;Shadow lifting"
+// @ART-description: "Lifts (or darkens) the shadows."
+// @ART-author: "Alberto Griggio"
+// @ART-license: "GPL-3.0-or-later"
 
 import "_artlib";
 

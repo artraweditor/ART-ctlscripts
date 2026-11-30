@@ -18,6 +18,9 @@
  */
 
 // @ART-label: "$CTL_WB_AND_PRIMARIES_CORRECTION;WB and primaries correction"
+// @ART-description: "White balance and RGB primaries correction."
+// @ART-author: "Alberto Griggio"
+// @ART-license: "GPL-3.0-or-later"
 // @ART-colorspace: "rec2020"
 
 import "_artlib";

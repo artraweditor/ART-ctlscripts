@@ -1,4 +1,7 @@
 // @ART-label: "$CTL_SATURATION_VIBRANCE;Saturation/Vibrance"
+// @ART-description: "Saturation and vibrance adjustment."
+// @ART-author: "Alberto Griggio"
+// @ART-license: "GPL-3.0-or-later"
 // @ART-colorspace: "rec709"
 
 

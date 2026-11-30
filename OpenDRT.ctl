@@ -798,6 +798,9 @@ float3 transform(float p_R, float p_G, float p_B,
 //-----------------------------------------------------------------------------
 
 // @ART-label: "OpenDRT"
+// @ART-description: "Port of OpenDRT, the open display rendering transform, with a reduced set of controls."
+// @ART-author: "Jed Smith (OpenDRT); ported to ART"
+// @ART-license: "GPL-3.0"
 // @ART-colorspace: "rec2020"
 // @ART-lut: 64
 

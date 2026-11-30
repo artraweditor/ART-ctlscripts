@@ -1,6 +1,9 @@
 // simple "film" density filter for ART
 
 // @ART-label: "$CTL_FILM_DENSITY;Film density"
+// @ART-description: "Increases saturation while also lowering luminance, emulating the \"film density\" filters available for some video editors."
+// @ART-author: "Alberto Griggio"
+// @ART-license: "GPL-3.0-or-later"
 // @ART-colorspace: "rec2020"
 
 import "_artlib";

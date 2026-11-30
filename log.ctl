@@ -1,5 +1,8 @@
 // @ART-colorspace: "rec2020"
 // @ART-label: "$CTL_LOG_CONVERSION;Log conversion"
+// @ART-description: "Conversion between linear and various log encodings (ACEScct, ARRI LogC4, RED Log3G10, Sony S-Log3, Fujifilm F-Log2, AgX log2), in both directions."
+// @ART-author: "Alberto Griggio"
+// @ART-license: "GPL-3.0-or-later"
 // @ART-lut: -1
 
 import "_artlib";

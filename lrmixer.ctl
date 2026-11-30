@@ -16,6 +16,9 @@
  */
 
 // @ART-label: "Lightroom-style color mixer"
+// @ART-description: "Approximation of Lightroom's Color Mixer: hue, saturation and luminance sliders for each of 8 color bands, plus global saturation, operating in linear ProPhoto RGB. Based on findings by the RAWmakase project; it is an approximation, not an exact match."
+// @ART-author: "Alberto Griggio"
+// @ART-license: "GPL-3.0-or-later"
 // @ART-colorspace: "ProPhoto"
 
 import "_artlib";

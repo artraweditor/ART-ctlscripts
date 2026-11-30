@@ -1,4 +1,7 @@
 // @ART-label: "$CTL_GAMMA_SLOPE;Gamma/slope"
+// @ART-description: "Gamma/slope curve (forward or reverse), with exponent and offset controls."
+// @ART-author: "Alberto Griggio"
+// @ART-license: "GPL-3.0-or-later"
 // @ART-colorspace: "rec2020"
 // @ART-lut: -1
 

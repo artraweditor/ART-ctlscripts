@@ -1,4 +1,7 @@
 // @ART-label: "$CTL_COLOR_BALANCE_RGB;Color balance RGB"
+// @ART-description: "Color balance RGB: hue shift, vibrance, contrast, and chroma / saturation / brilliance grading for shadows, midtones and highlights."
+// @ART-author: "darktable developers (original darktable module); adapted for ART"
+// @ART-license: "GPL-3.0-or-later"
 // @ART-colorspace: "rec2020"
 
 // adapted (with simplifications/shortcuts) from colorbalancergb.c of

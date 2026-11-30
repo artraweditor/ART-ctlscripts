@@ -18,6 +18,9 @@
  */
 
 // @ART-label: "$CTL_TINT_BY_LUMINANCE;Tint by luminance"
+// @ART-description: "Adds a color cast to each pixel according to its luminance."
+// @ART-author: "Alberto Griggio"
+// @ART-license: "GPL-3.0-or-later"
 // @ART-colorspace: "rec2020"
 
 import "_artlib";

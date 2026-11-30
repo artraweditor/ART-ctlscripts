@@ -5,6 +5,9 @@
 
 // @ART-colorspace: "rec2020"
 // @ART-label: "$CTL_SUBTRACTIVE_COLOR_MIXING;Subtractive color mixing"
+// @ART-description: "Mixes a user-selected RGB color with the image in a subtractive manner, i.e. as if the two colors were mixed like paint."
+// @ART-author: "Scott Allen Burns (original algorithm); adapted for ART"
+// @ART-license: "CC BY-SA 4.0"
 // @ART-lut: 32
 
 import "_artlib";

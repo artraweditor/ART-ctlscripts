@@ -1,5 +1,8 @@
 // @ART-colorspace: "rec2020"
 // @ART-label: "$CTL_TETRAHEDRAL_COLOR_WARPING_HSL;Tetrahedral color warping (HSL)"
+// @ART-description: "Color warping by means of tetrahedral division of the RGB color cube, using a HSL interface."
+// @ART-author: "Alberto Griggio; tetrahedral interpolation by calvinsilly, Ember Light and Nick Eason (TetraInterp-DCTL)"
+// @ART-license: "GPL-3.0-or-later (contains code under the MIT license, Copyright (c) 2021 calvinsilly, Ember Light, Nick Eason)"
 
 import "_artlib";
 import "_tetrainterp";

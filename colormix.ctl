@@ -1,5 +1,8 @@
 // @ART-colorspace: "rec2020"
 // @ART-label: "$CTL_COLOR_MIXING;Color mixing"
+// @ART-description: "Mixes a user-selected RGB color with the image, using various blending modes."
+// @ART-author: "Alberto Griggio"
+// @ART-license: "GPL-3.0-or-later"
 
 import "_artlib";
 

@@ -1,4 +1,7 @@
 // @ART-label: "$CTL_GRAPHICAL_EQUALIZER_BY_LUMINANCE;Graphical equalizer by luminance"
+// @ART-description: "Graphical (curve-based) equalizer: adjusts hue, saturation or luminance according to the luminance of each pixel."
+// @ART-author: "Alberto Griggio"
+// @ART-license: "GPL-3.0-or-later"
 // @ART-colorspace: "rec2020"
 
 import "_artlib";

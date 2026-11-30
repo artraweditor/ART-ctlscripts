@@ -1,4 +1,7 @@
 // @ART-label: "$CTL_POSTERIZATION;Posterization"
+// @ART-description: "Simulates a posterization effect by reducing the bit depth of the image."
+// @ART-author: "Alberto Griggio"
+// @ART-license: "GPL-3.0-or-later"
 // @ART-colorspace: "rec709"
 
 import "_artlib";

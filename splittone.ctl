@@ -1,5 +1,8 @@
 // @ART-colorspace: "rec2020"
 // @ART-label: "$CTL_SIMPLE_SPLIT_TONING;Simple split toning"
+// @ART-description: "Simple split toning (hue and strength for highlights and shadows)."
+// @ART-author: "Alberto Griggio"
+// @ART-license: "GPL-3.0-or-later"
 
 float pow0(float x, float e) { if (x < 0) return x; else return pow(x, e); }
 

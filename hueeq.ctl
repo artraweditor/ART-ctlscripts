@@ -18,6 +18,9 @@
  */
 
 // @ART-label: "$CTL_EQUALIZER_BY_HUE;Equalizer by hue"
+// @ART-description: "Adjusts the hue, saturation or luminance of each pixel according to its hue."
+// @ART-author: "Alberto Griggio"
+// @ART-license: "GPL-3.0-or-later"
 // @ART-colorspace: "rec2020"
 
 import "_artlib";

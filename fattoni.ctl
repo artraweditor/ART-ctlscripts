@@ -1,4 +1,7 @@
 // @ART-label: "$CTL_FATTONI_SPLIT_TONING;FatToni - Split Toning"
+// @ART-description: "Split toning for monochrome or color images with independent hue and saturation controls for highlights, shadows and an optional base \"paper\" tint, plus controls to shape how the tones blend (midpoint, separation, contrast)."
+// @ART-author: "Spoilerhead (port to ART, 2026), based on asp_plugins"
+// @ART-license: "GPL-2.0-or-later"
 // @ART-param: ["highlight_hue", "$CTL_HIGHLIGHT_HUE;Highlight hue", 0.0, 360.0, 0.0, 1.0]
 // @ART-param: ["highlight_sat", "$CTL_HIGHLIGHT_SATURATION;Highlight saturation", 0.0, 100.0, 0.0, 1.0]
 // @ART-param: ["shadow_hue", "$CTL_SHADOW_HUE;Shadow hue", 0.0, 360.0, 0.0, 1.0]

@@ -23,6 +23,9 @@
  */
 
 // @ART-label: "Lightroom-style color grading"
+// @ART-description: "Approximation of Lightroom's Color Grading: color wheels for shadows, midtones, highlights and global, with blending, balance and per-region luminance, operating in linear ProPhoto RGB. Based on findings by the RAWmakase project; it is an approximation, not an exact match."
+// @ART-author: "Alberto Griggio"
+// @ART-license: "GPL-3.0-or-later"
 // @ART-colorspace: "ProPhoto"
 
 import "_artlib";

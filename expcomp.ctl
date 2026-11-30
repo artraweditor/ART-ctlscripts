@@ -1,4 +1,7 @@
 // @ART-label: "$CTL_EXPOSURE_COMPENSATION;Exposure compensation"
+// @ART-description: "Simple exposure compensation (in Ev)."
+// @ART-author: "Alberto Griggio"
+// @ART-license: "GPL-3.0-or-later"
 // @ART-lut: -1
 // 
 // @ART-param: ["ev", "$CTL_EXPOSURE_COMPENSATION_EV;Exposure compensation (Ev)", -10, 10, 0, 0.01]

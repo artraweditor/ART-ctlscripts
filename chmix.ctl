@@ -1,4 +1,7 @@
 // @ART-label: "$CTL_CHANNEL_MIXER;Channel mixer"
+// @ART-description: "Channel mixer: each output channel is a linear combination of the input R, G and B channels."
+// @ART-author: "Alberto Griggio"
+// @ART-license: "GPL-3.0-or-later"
 
 // @ART-param: ["rr", "$CTL_RED;Red", -2.5, 2.5, 1, 0.01, "$CTL_RED;Red"]
 // @ART-param: ["rg", "$CTL_GREEN;Green", -2.5, 2.5, 0, 0.01, "$CTL_RED;Red"]

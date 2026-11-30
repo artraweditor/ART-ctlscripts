@@ -2,6 +2,9 @@
 //
 // @ART-colorspace: "rec2020"
 // @ART-label: "$CTL_GAMUT_COMPRESSION;Gamut compression"
+// @ART-description: "Gamut compression using the ACES method."
+// @ART-author: "Alberto Griggio, based on the ACES gamut compression algorithm (Jed Smith, gamut-compress)"
+// @ART-license: "GPL-3.0-or-later"
 
 import "_artlib";
 

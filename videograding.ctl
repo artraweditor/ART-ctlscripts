@@ -1,4 +1,7 @@
 // @ART-label: "Video grading (lift/gamma/gain)"
+// @ART-description: "Primary colour grading in log space (ACEScct) with the classic lift/gamma/gain controls (each with a hue/saturation colour cast and a luminance adjuster), plus global offset, contrast (with pivot) and saturation."
+// @ART-author: "Alberto Griggio"
+// @ART-license: "GPL-3.0-or-later"
 // @ART-colorspace: "rec2020"
 
 // Primary colour grading in log space, with the lift/gamma/gain controls found

@@ -1,4 +1,7 @@
 // @ART-label: "$CTL_SILICONBONK_BW;SiliconBonk - B&W Conversion"
+// @ART-description: "Converts color images to black and white using lens-filter-style hue/luminance separation, a film-like midpoint/contrast curve, and polynomial highlight/shadow protection to prevent clipping. Original saturation can be blended back for subtle residual color."
+// @ART-author: "Spoilerhead (port to ART, 2026), based on asp_plugins"
+// @ART-license: "GPL-2.0-or-later"
 // @ART-param: ["hue", "$CTL_HUE;Hue", 0.0, 360.0, 0.0, 1.0]
 // @ART-param: ["luma", "$CTL_LUMINANCE_CHANGE;Luminance change", -100.0, 100.0, 0.0, 1.0]
 // @ART-param: ["saturation", "$CTL_SATURATION;Saturation", 0.0, 200.0, 0.0, 1.0]

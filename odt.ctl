@@ -29,6 +29,9 @@ SOFTWARE.
 // 
 // @ART-colorspace: "rec2020"
 // @ART-label: "$CTL_ART_OUTPUT_TRANSFORM;ART output transform"
+// @ART-description: "ART's take on tone mapping from scene to display."
+// @ART-author: "Alberto Griggio, with parts adapted from utility-dctls by Thatcher Freeman"
+// @ART-license: "GPL-3.0-or-later (contains code under the MIT license, Copyright (c) 2023 Thatcher Freeman)"
 // 
 
 // @ART-param: ["mode", "$CTL_COLOR_MODE;Color mode", ["Legacy", "Blender-AgX", "Neutral"], 2]

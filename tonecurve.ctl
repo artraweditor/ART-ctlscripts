@@ -1,4 +1,7 @@
 // @ART-label: "$CTL_TONE_CURVE;Tone curve"
+// @ART-description: "Tone curve."
+// @ART-author: "Alberto Griggio"
+// @ART-license: "GPL-3.0-or-later"
 // @ART-colorspace: "rec2020"
 
 import "_artlib";

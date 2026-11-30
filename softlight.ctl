@@ -1,6 +1,9 @@
 // 
 // @ART-colorspace: "rec709"
 // @ART-label: "$CTL_SOFTLIGHT;Softlight"
+// @ART-description: "Soft light blending of the image with itself, with a shadows/highlights balance control."
+// @ART-author: "Alberto Griggio"
+// @ART-license: "GPL-3.0-or-later"
 // 
 
 // @ART-param: ["strength", "$CTL_STRENGTH;Strength", 0.0, 100.0, 0.0, 0.1]

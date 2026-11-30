@@ -1,4 +1,7 @@
 // @ART-label: "The One tone mapper"
+// @ART-description: "\"The One tone mapper\": a tone mapper inspired by AgX, with base curve, per-channel RGB curves, brightness, contrast, saturation and white point controls."
+// @ART-author: "Alberto Griggio"
+// @ART-license: "GPL-3.0-or-later"
 // @ART-colorspace: "rec2020"
 //
 // inspired by the AgX picture formation (https://github.com/sobotka/AgX)

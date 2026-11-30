@@ -26,6 +26,9 @@ import "_artlib";
 
 // @ART-colorspace: "rec2020"
 // @ART-label: "$CTL_GENERALISED_HYPERBOLIC_STRETCH;Generalised hyperbolic stretch"
+// @ART-description: "Generalised hyperbolic stretch, ported from Siril; applicable to RGB, luminance or saturation."
+// @ART-author: "Siril developers (Francois Meyer, team free-astro); ported to ART"
+// @ART-license: "GPL-3.0-or-later"
 
 // @ART-param: ["mode", "$CTL_MODE;Mode", ["RGB", "$CTL_LUMINANCE;Luminance", "$CTL_SATURATION;Saturation"], 0]
 // @ART-param: ["D", "$CTL_STRETCH_FACTOR;Stretch factor (D)", 0, 10, 0, 0.001]
